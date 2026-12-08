@@ -1,6 +1,6 @@
 module codello.dev/govanity
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/lmittmann/tint v1.2.1
